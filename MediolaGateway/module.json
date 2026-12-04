@@ -1,0 +1,18 @@
+{
+    "id": "{F1ED2164-E224-4BBC-8CBB-24AF1C6B0666}",
+    "name": "MediolaGateway",
+    "type": 1,
+    "vendor": "Mediola",
+    "aliases": [
+        "Mediola Gateway"
+    ],
+    "parentRequirements": [],
+    "childRequirements": [
+        "{D6233B7D-AC22-4790-83AC-C2CC51A98246}"
+    ],
+    "implemented": [
+        "{8A8F5D5B-0B60-434F-86E8-F732BE452D80}"
+    ],
+    "prefix": "MEDIOLA",
+    "url": "https://github.com/Konry/IPSMediolaShutterControl/tree/main/MediolaGateway"
+}

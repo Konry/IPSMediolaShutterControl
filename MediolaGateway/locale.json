@@ -1,0 +1,15 @@
+{
+    "translations": {
+        "de": {
+            "Mediola Gateway": "Mediola Gateway",
+            "Host": "Adresse",
+            "Password": "Passwort",
+            "Test connection": "Verbindung testen",
+            "No connection or wrong password": "Keine Verbindung oder falsches Passwort",
+            "No connection. Check host and password.": "Keine Verbindung. Adresse und Passwort prüfen.",
+            "Connected, firmware": "Verbunden, Firmware",
+            "Becker shutters": "Becker-Rollläden",
+            "none": "keine"
+        }
+    }
+}

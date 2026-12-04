@@ -1,0 +1,37 @@
+{
+    "translations": {
+        "de": {
+            "Becker Shutter (Mediola)": "Becker Rollladen (Mediola)",
+            "Address": "Adresse",
+            "Swap up and down": "Auf und Ab tauschen",
+            "Run time fully closing": "Laufzeit ganz zu",
+            "Run time fully opening": "Laufzeit ganz auf",
+            "Open": "Auf",
+            "Stop": "Stopp",
+            "Close": "Ab",
+            "Control": "Steuerung",
+            "Position": "Position",
+            "Address missing (6 hex characters)": "Adresse fehlt (6 Zeichen, 0-9 und A-F)",
+            "Address missing.": "Adresse fehlt.",
+            "Gateway not connected.": "Gateway nicht verbunden.",
+            "Gateway did not confirm the command.": "Gateway hat den Befehl nicht bestätigt.",
+            "Enter both run times for intermediate positions.": "Für Zwischenpositionen erst beide Laufzeiten eintragen.",
+            "Preset": "Lage",
+            "Presets": "Lagen",
+            "Name": "Name",
+            "Nearly closed": "Lüftung",
+            "Measure run times": "Laufzeiten messen",
+            "Start from the end position, click when the shutter stops by itself.": "Aus der Endlage starten, klicken, wenn der Rollladen von selbst stoppt.",
+            "Start closing": "Messung ab starten",
+            "Down, gaps still open": "Unten, Schlitze offen",
+            "Fully closed": "Ganz zu",
+            "Start opening": "Messung auf starten",
+            "Fully open": "Ganz offen",
+            "Start the closing measurement first.": "Erst die Messung ab starten.",
+            "Start a measurement first.": "Erst eine Messung starten.",
+            "Closing time: %s s": "Laufzeit zu: %s s",
+            "Opening time: %s s": "Laufzeit auf: %s s",
+            "Nearly closed: %d %%": "Lüftung: %d %%"
+        }
+    }
+}

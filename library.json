@@ -1,0 +1,12 @@
+{
+    "id": "{99A78DA6-805A-11BC-F64A-338A03F7957B}",
+    "author": "Konry",
+    "name": "IPSMediolaShutterControl",
+    "url": "https://github.com/Konry/IPSMediolaShutterControl",
+    "compatibility": {
+        "version": "7.1"
+    },
+    "version": "1.0",
+    "build": 1,
+    "date": 0
+}

@@ -1,0 +1,18 @@
+{
+    "id": "{5E66464A-B147-40B7-8E38-004740B4AD42}",
+    "name": "BeckerShutter",
+    "type": 3,
+    "vendor": "Becker",
+    "aliases": [
+        "Becker Shutter (Mediola)"
+    ],
+    "parentRequirements": [
+        "{8A8F5D5B-0B60-434F-86E8-F732BE452D80}"
+    ],
+    "childRequirements": [],
+    "implemented": [
+        "{D6233B7D-AC22-4790-83AC-C2CC51A98246}"
+    ],
+    "prefix": "BECKER",
+    "url": "https://github.com/Konry/IPSMediolaShutterControl/tree/main/BeckerShutter"
+}

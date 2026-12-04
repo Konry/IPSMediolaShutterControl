@@ -1,0 +1,18 @@
+{
+    "id": "{84323637-BE9B-40F5-8E3F-9AC776C716FB}",
+    "name": "MediolaConfigurator",
+    "type": 4,
+    "vendor": "Mediola",
+    "aliases": [
+        "Mediola Configurator"
+    ],
+    "parentRequirements": [
+        "{8A8F5D5B-0B60-434F-86E8-F732BE452D80}"
+    ],
+    "childRequirements": [],
+    "implemented": [
+        "{D6233B7D-AC22-4790-83AC-C2CC51A98246}"
+    ],
+    "prefix": "MEDIOLACONF",
+    "url": "https://github.com/Konry/IPSMediolaShutterControl/tree/main/MediolaConfigurator"
+}

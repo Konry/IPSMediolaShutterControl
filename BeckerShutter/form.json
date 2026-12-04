@@ -1,0 +1,135 @@
+{
+    "elements": [
+        {
+            "type": "ValidationTextBox",
+            "name": "Address",
+            "caption": "Address"
+        },
+        {
+            "type": "CheckBox",
+            "name": "ReverseDirection",
+            "caption": "Swap up and down"
+        },
+        {
+            "type": "NumberSpinner",
+            "name": "TimeClose",
+            "caption": "Run time fully closing",
+            "suffix": " s",
+            "digits": 1,
+            "minimum": 0
+        },
+        {
+            "type": "NumberSpinner",
+            "name": "TimeOpen",
+            "caption": "Run time fully opening",
+            "suffix": " s",
+            "digits": 1,
+            "minimum": 0
+        },
+        {
+            "type": "List",
+            "name": "Presets",
+            "caption": "Presets",
+            "rowCount": 5,
+            "add": true,
+            "delete": true,
+            "columns": [
+                {
+                    "caption": "Name",
+                    "name": "Name",
+                    "width": "auto",
+                    "add": "",
+                    "edit": {
+                        "type": "ValidationTextBox"
+                    }
+                },
+                {
+                    "caption": "Position",
+                    "name": "Position",
+                    "width": "120px",
+                    "add": 50,
+                    "edit": {
+                        "type": "NumberSpinner",
+                        "minimum": 0,
+                        "maximum": 100,
+                        "suffix": " %"
+                    }
+                }
+            ]
+        }
+    ],
+    "actions": [
+        {
+            "type": "RowLayout",
+            "items": [
+                {
+                    "type": "Button",
+                    "caption": "Open",
+                    "onClick": "BECKER_Open($id);"
+                },
+                {
+                    "type": "Button",
+                    "caption": "Stop",
+                    "onClick": "BECKER_Stop($id);"
+                },
+                {
+                    "type": "Button",
+                    "caption": "Close",
+                    "onClick": "BECKER_Close($id);"
+                }
+            ]
+        },
+        {
+            "type": "ExpansionPanel",
+            "caption": "Measure run times",
+            "items": [
+                {
+                    "type": "Label",
+                    "caption": "Start from the end position, click when the shutter stops by itself."
+                },
+                {
+                    "type": "RowLayout",
+                    "items": [
+                        {
+                            "type": "Button",
+                            "caption": "Start closing",
+                            "onClick": "BECKER_CalibrateStart($id, true);"
+                        },
+                        {
+                            "type": "Button",
+                            "caption": "Down, gaps still open",
+                            "onClick": "BECKER_CalibrateMark($id);"
+                        },
+                        {
+                            "type": "Button",
+                            "caption": "Fully closed",
+                            "onClick": "BECKER_CalibrateEnd($id);"
+                        }
+                    ]
+                },
+                {
+                    "type": "RowLayout",
+                    "items": [
+                        {
+                            "type": "Button",
+                            "caption": "Start opening",
+                            "onClick": "BECKER_CalibrateStart($id, false);"
+                        },
+                        {
+                            "type": "Button",
+                            "caption": "Fully open",
+                            "onClick": "BECKER_CalibrateEnd($id);"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "status": [
+        {
+            "code": 201,
+            "icon": "error",
+            "caption": "Address missing (6 hex characters)"
+        }
+    ]
+}
